@@ -51,29 +51,89 @@
 
 
 
-double CalculateAverageGrade(int[] grades)
+// double CalculateAverageGrade(int[] grades)
+// {
+//     int sum = 0;
+//     foreach (int grade in grades)
+//     {
+//         sum += grade;
+//     }
+//     return (double)sum / grades.Length;
+// }
+// int CountFives(int[] grades)
+// {
+//     int count = 0;
+//     foreach (int cn in grades)
+//     {
+//         if (cn == 5)
+//         {
+//             count++;
+//         }
+//     }
+//      return count;
+// }
+
+// int[] grades = { 4, 5, 3, 5, 4 };
+// double average = CalculateAverageGrade(grades);
+// Console.WriteLine(average);
+// Console.WriteLine(CountFives(grades));
+
+// // Задание Б
+
+// void PrintPerson(string name, int age)
+// {
+//     Console.WriteLine($"Имя {name}, возраст {age}");
+// }
+
+// PrintPerson("Иван", 16);
+// PrintPerson("Саша", 17);
+// PrintPerson("Илья", 18);
+
+// // Задание В
+
+// bool IsEven(int number)
+// {
+//     return number % 2 == 0;
+// }
+
+// int number = 10;
+
+// if (IsEven(number))
+// {
+//     Console.WriteLine("Число четное");
+// }else
+// {
+//     Console.WriteLine("Число не четное");
+// }
+
+// Вариант 1
+
+// void PrintSeparator()
+// {
+//     Console.WriteLine("____________________");
+// }
+
+// Console.WriteLine("Начало программы");
+// PrintSeparator();
+// Console.WriteLine("Основная программа");
+// PrintSeparator();
+// Console.WriteLine("Конец программы");
+
+// Console.WriteLine();
+
+// Вариант 3
+
+bool IsPositive(int number)
 {
-    int sum = 0;
-    foreach (int grade in grades)
-    {
-        sum += grade;
-    }
-    return (double)sum / grades.Length;
-}
-int CountFives(int[] grades)
-{
-    int count = 0;
-    foreach (int cn in grades)
-    {
-        if (cn == 5)
-        {
-            count++;
-        }
-    }
-     return count;
+    return number > 0;
 }
 
-int[] grades = { 4, 5, 3, 5, 4 };
-double average = CalculateAverageGrade(grades);
-Console.WriteLine(average);
-Console.WriteLine(CountFives(grades));
+int number = -1;
+
+if(IsPositive(number))
+{
+    Console.WriteLine("Число положительное");
+}else
+{
+    Console.WriteLine("Число отрицательное");
+}
